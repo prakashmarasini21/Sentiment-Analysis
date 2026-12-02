@@ -1,4 +1,4 @@
-# CS 661 Week 5 – IMDb Sentiment Analysis
+IMDb Sentiment Analysis
 
 A Streamlit demonstration app for the Week 5 NLP sentiment analysis project. The classifier uses TF-IDF features and Logistic Regression to predict **Positive** or **Negative** sentiment.
 
@@ -14,14 +14,6 @@ The `results/` folder contains the reported evaluation metrics, confusion matrix
 
 The supplied evaluation files reflect the results reported from the project notebook. The trained model and full misclassified-review CSV must be exported from your own Colab run and added separately.
 
-## Files to add from Google Colab
-
-Required for live predictions:
-- `sentiment_analysis_model.pkl` (place beside `app.py`)
-
-Recommended:
-- `results/incorrect_predictions.csv`
-- `results/gemini_sentiment_analysis_review.txt`
 
 Do **not** upload the IMDb source dataset or any API key to GitHub. The model pickle may be large and can be sensitive to scikit-learn version differences.
 
