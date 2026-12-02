@@ -32,10 +32,7 @@ streamlit run app.py
 4. Ensure `sentiment_analysis_model.pkl` is available beside `app.py` for live predictions.
 5. Add Gemini secrets only if you want the app's optional Gemini button:
 
-```toml
-GEMINI_API_KEY = "your_actual_api_key"
-GEMINI_MODEL = "gemini-3.5-flash"
-```
+
 
 Use a model identifier available to your Google AI Studio API key. Never commit the key to GitHub.
 
