@@ -1,6 +1,6 @@
 IMDb Sentiment Analysis
 
-A Streamlit demonstration app for the Week 5 NLP sentiment analysis project. The classifier uses TF-IDF features and Logistic Regression to predict **Positive** or **Negative** sentiment.
+A Streamlit demonstration app for the NLP sentiment analysis project. The classifier uses TF-IDF features and Logistic Regression to predict **Positive** or **Negative** sentiment.
 
 ## Project results included
 
@@ -23,15 +23,6 @@ Do **not** upload the IMDb source dataset or any API key to GitHub. The model pi
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-## Deploy on Streamlit Community Cloud
-
-1. Push this project folder to your own GitHub repository.
-2. In Streamlit Community Cloud, create an app from that repository.
-3. Set the main file path to `app.py`.
-4. Ensure `sentiment_analysis_model.pkl` is available beside `app.py` for live predictions.
-5. Add Gemini secrets only if you want the app's optional Gemini button:
-
 ```toml
 GEMINI_API_KEY = "your_actual_api_key"
 GEMINI_MODEL = "gemini-3.5-flash"
