@@ -1,0 +1,6 @@
+Test Type,Expected Interpretation,Model Prediction,Confidence (%),Positive Probability (%),Negative Probability (%)
+Clearly Positive,Positive,Positive,86.12,86.12,13.88
+Clearly Negative,Negative,Negative,99.97,0.03,99.97
+Neutral / Factual,Neutral (unsupported class),Negative,57.77,42.23,57.77
+Sarcastic,Negative (sarcastic meaning),Positive,79.01,79.01,20.99
+Mixed Sentiment,Mixed (unsupported class),Negative,85.68,14.32,85.68
