@@ -16,7 +16,7 @@ ERRORS_PATH = RESULTS_DIR / "incorrect_predictions.csv"
 TEST_RESULTS_PATH = RESULTS_DIR / "new_text_sentiment_testing.csv"
 GEMINI_REPORT_PATH = RESULTS_DIR / "gemini_sentiment_analysis_review.txt"
 
-st.set_page_config(page_title="IMDb Sentiment Analyzer | CS 661", page_icon="🎬", layout="wide")
+st.set_page_config(page_title="IMDb Sentiment Analyzer", page_icon="🎬", layout="wide")
 
 def preprocess_text(text):
     """Keep preprocessing consistent with the Colab training notebook."""
@@ -42,7 +42,7 @@ def predict_one(model, text):
     return str(prediction), probability_map, probability_map.get(pred_key, max(probability_map.values()))
 
 st.title("🎬 IMDb Movie Review Sentiment Analyzer")
-st.write("**CS 661 – Week 5 | NLP Sentiment Analysis**")
+st.write("**NLP Sentiment Analysis**")
 st.write("Classifies text as **Positive** or **Negative** using TF-IDF and Logistic Regression.")
 
 model = load_model()
